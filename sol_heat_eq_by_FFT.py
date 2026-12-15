@@ -2,6 +2,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.integrate import odeint
+# this is the code for the solution of heat equation using the fast 
+# fourier transformation 
+
 
 # ------------------------------------------------
 # 1. Physical parameters
